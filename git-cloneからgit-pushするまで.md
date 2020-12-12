@@ -27,3 +27,5 @@ hoge_hogeには変更した内容を入れる。
 しかし、このリポジトリは複数人で編集を行っているため、他の人の変更をローカルに反映する必要がある。  
 `git pull origin main`
 してからadd以降を行う。
+  
+> [【メモ】GitHubでgit clone〜git pushまで](https://qiita.com/nt_naito/items/c5ea999a2638e03ee418)
