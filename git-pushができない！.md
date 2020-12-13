@@ -9,3 +9,5 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
   
 ローカルリポジトリ(自分のpc)がリモートリポジトリ(GitHub)と比べて最新じゃないよ！  
 といっているので`git pull`しよう。
+  
+リモートに上げてしまったコミットを編集しちゃった場合も出るらしい。
