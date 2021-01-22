@@ -8,6 +8,6 @@ hint: (e.g., 'git pull ...') before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
   
 ローカルリポジトリ(自分のpc)がリモートリポジトリ(GitHub)と比べて最新じゃないよ！  
-といっているので`git pull`しよう。
+といっているので`git pull`してから`git push`する。
   
 リモートに上げてしまったコミットを編集しちゃった場合も出るらしい。
